@@ -35,6 +35,6 @@ log_jacob.Update()
 log_jacob = log_jacob.GetOutput()
 
 itk.imwrite(jacob, "transform_jacob.nii.gz")
-itk.imwrite(jacob, "transform_log_jacob.nii.gz")
+itk.imwrite(log_jacob, "transform_log_jacob.nii.gz")
 ```
 
